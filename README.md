@@ -15,7 +15,7 @@ branch.
 | 1.26 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.25 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.24 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 1.23 | ✅ | ✅ | ✅ | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/50791851608/job/156743777951 "failure") | ✅ |
+| 1.23 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.22 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.21 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.20 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -42,7 +42,7 @@ branch.
 | gccgo-13 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-12 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-11 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
-| gccgo-10 | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/50791851608/job/156743771277 "failure") | — | ✅ | ✅ | ✅ |
+| gccgo-10 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 | gccgo-9 | ✅ | ✅ | — | ✅ | ✅ | ✅ |
 
 ✅ success · ❌ failure · ⏹️ cancelled · ⏭️ skipped · — not in matrix
