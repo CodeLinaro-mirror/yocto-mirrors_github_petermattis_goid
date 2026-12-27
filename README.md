@@ -10,12 +10,12 @@ branch.
 <!-- build-status:start -->
 | Go | 386 | aarch64 | armv6 | armv7 | s390x | x64 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.28.0-rc.1 | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/51937139165/job/160579170597 "failure") | ✅ | ✅ | ✅ | ✅ |
-| 1.27 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 1.26 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 1.28.0-rc.1 | ✅ | ✅ | ✅ | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/52098315017/job/161093110440 "failure") | ✅ |
+| 1.27 | ✅ | ✅ | ✅ | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/52098315017/job/161093110464 "failure") | ✅ |
+| 1.26 | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/52098315017/job/161093110338 "failure") | ✅ | ✅ | ✅ | ✅ |
 | 1.25 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.24 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 1.23 | ✅ | ✅ | ✅ | ✅ | [❌](https://github.com/petermattis/goid/actions/runs/51937139165/job/160579170570 "failure") | ✅ |
+| 1.23 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.22 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.21 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 1.20 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
